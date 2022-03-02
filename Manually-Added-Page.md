@@ -13,4 +13,4 @@ You can also insert an Image. Or a [link](https://github.com/yohn-dezmon/conflue
 
 # Embedding a Google Drawing
 
-![drawing](https://docs.google.com/drawings/d/e/2PACX-1vSCVIBmYfniJL8jLrnNOzrOLJR2PjRN8cLeABrNSohhDIZD0vIT2goVFpki3ZrDcUqmTO8SJCmpgeax/pub?w=960&h=720)
+![resources](https://docs.google.com/drawings/d/e/2PACX-1vSCVIBmYfniJL8jLrnNOzrOLJR2PjRN8cLeABrNSohhDIZD0vIT2goVFpki3ZrDcUqmTO8SJCmpgeax/pub?w=960&h=720)
